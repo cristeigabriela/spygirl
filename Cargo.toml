@@ -1,0 +1,25 @@
+[package]
+name = "spygirl"
+version = "0.1.0"
+edition = "2024"
+
+authors = ["Gabriela Cristei <cristei.g772@gmail.com>"]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+colored = "2"
+serde = { version = "1", features = ["derive"] }
+wmi = "0.18"
+wincorda = "0.1.1"
+winapi = { version = "0.3.9", features = [
+    "tlhelp32",
+    "processthreadsapi",
+    "handleapi",
+    "synchapi",
+    "sysinfoapi",
+    "consoleapi",
+    "winnt",
+    "wincon",
+    "winuser",
+    "minwinbase",
+] }
